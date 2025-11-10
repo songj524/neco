@@ -1,0 +1,8 @@
+rootProject.name = 'test'
+
+include 'gateway-service'
+include 'eureka-server'
+include 'customer-service'
+include 'category-service'
+include 'post-service'
+include 'auth-service'
